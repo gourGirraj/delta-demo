@@ -1,2 +1,2 @@
 # delta-demo
-This is demo project for git and git hub 
+This is demo project for git and git hub. 
